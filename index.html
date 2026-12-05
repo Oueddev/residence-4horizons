@@ -279,6 +279,9 @@ footer p{color:rgba(251,246,240,.62);font-size:13px}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero-bg{animation:none}}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:80;width:56px;height:56px;border-radius:50%;background:var(--plum);color:var(--gold2);display:grid;place-items:center;box-shadow:0 14px 34px rgba(35,22,18,.38);border:1px solid rgba(235,211,168,.35);transition:transform .35s ease,box-shadow .35s ease}
+.wa-float:hover{transform:translateY(-4px) scale(1.05);box-shadow:0 18px 40px rgba(35,22,18,.45)}
+.wa-float svg{width:27px;height:27px;fill:currentColor}
 </style>
 </head>
 <body>
@@ -536,6 +539,14 @@ footer p{color:rgba(251,246,240,.62);font-size:13px}
       <figure class="g-item" data-cat="accueil"><img src="img/facade.jpg" alt="Façade de la résidence" loading="lazy"><figcaption>La façade</figcaption></figure>
       <figure class="g-item" data-cat="salon"><img src="img/salon-2.jpg" alt="Salon meublé" loading="lazy"><figcaption>Salon privé</figcaption></figure>
       <figure class="g-item" data-cat="accueil"><img src="img/reception-2.jpg" alt="Comptoir d'accueil" loading="lazy"><figcaption>Accueil</figcaption></figure>
+      <figure class="g-item wide" data-cat="table"><img src="img/off-restaurant-enseigne.jpg" alt="Mur du restaurant 4 Horizons en lettres dorées" loading="lazy" decoding="async"><figcaption>La salle, enseigne dorée</figcaption></figure>
+      <figure class="g-item" data-cat="table"><img src="img/off-restaurant-salle.jpg" alt="Tables dressées du restaurant climatisé" loading="lazy" decoding="async"><figcaption>Le restaurant</figcaption></figure>
+      <figure class="g-item" data-cat="chambre"><img src="img/off-chambre.jpg" alt="Chambre avec tête de lit bleu nuit" loading="lazy" decoding="async"><figcaption>Chambre supérieure</figcaption></figure>
+      <figure class="g-item tall" data-cat="chambre"><img src="img/off-chambre-2.jpg" alt="Chambre vue depuis l'entrée" loading="lazy" decoding="async"><figcaption>Chambre, vue d'entrée</figcaption></figure>
+      <figure class="g-item wide" data-cat="table"><img src="img/off-bar-vip.jpg" alt="Bar VIP et ses fauteuils orange" loading="lazy" decoding="async"><figcaption>Le bar VIP</figcaption></figure>
+      <figure class="g-item tall" data-cat="salon"><img src="img/off-salon.jpg" alt="Salon bleu nuit d'un appartement" loading="lazy" decoding="async"><figcaption>Salon d'appartement</figcaption></figure>
+      <figure class="g-item tall" data-cat="table"><img src="img/off-bar-2.jpg" alt="Banquettes orange du bar" loading="lazy" decoding="async"><figcaption>Banquettes du bar</figcaption></figure>
+      <figure class="g-item" data-cat="table"><img src="img/off-bar-salons.jpg" alt="Salon du bar sous les rideaux perlés" loading="lazy" decoding="async"><figcaption>Sous les rideaux</figcaption></figure>
     </div>
   </div>
 </section>
@@ -801,5 +812,9 @@ document.querySelectorAll('.rv').forEach(el => io.observe(el));
   "amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Wi-Fi"},{"@type":"LocationFeatureSpecification","name":"Parking"},{"@type":"LocationFeatureSpecification","name":"Restaurant"},{"@type":"LocationFeatureSpecification","name":"Climatisation"}]
 }
 </script>
+
+<a class="wa-float" href="https://wa.me/22676200048?text=Bonjour%20R%C3%A9sidence%204%20Horizons%2C%20je%20souhaite%20des%20informations%20et%20les%20disponibilit%C3%A9s." target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.02c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.1 8.1 0 0 1-1.24-4.24c0-4.48 3.65-8.12 8.13-8.12 2.17 0 4.21.85 5.74 2.38a8.07 8.07 0 0 1 2.38 5.74c0 4.48-3.65 8.11-8.13 8.11zm4.47-6.08c-.24-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.54.12-.16.24-.62.79-.76.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.69-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.31-.74-1.79-.19-.46-.39-.4-.54-.4h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28z"/></svg>
+</a>
 </body>
 </html>
